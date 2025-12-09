@@ -1,0 +1,24 @@
+{
+  "buttons": [
+    {
+      "label": "Avanzar",
+      "message": "A"
+    },
+    {
+      "label": "Parar",
+      "message": "P"
+    },
+    {
+      "label": "Izquierda",
+      "message": "I"
+    },
+    {
+      "label": "Derecha",
+      "message": "D"
+    },
+    {
+      "label": "Reversa",
+      "message": "R"
+    }
+  ]
+}
